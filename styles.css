@@ -1,0 +1,270 @@
+:root {
+  --verde-principal: #2E7D32;
+  --verde-claro: #A5D6A7;
+  --blanco: #FFFFFF;
+  --gris: #444;
+  --gris-claro: #f4f6f5;
+  --transparente: rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  color: var(--gris);
+  background-color: var(--gris-claro);
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: var(--blanco);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.logo .icon {
+  font-size: 1.5rem;
+}
+
+.logo h1 {
+  font-size: 1.2rem;
+  color: var(--verde-principal);
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: var(--gris);
+  margin: 0 0.8em;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+  color: var(--verde-principal);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 80vh;
+  background: url("https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--blanco);
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: var(--transparente);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 1em;
+}
+
+.hero-content h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5em;
+}
+
+.hero-content button {
+  background-color: var(--verde-principal);
+  border: none;
+  padding: 0.9em 1.8em;
+  border-radius: 30px;
+  color: var(--blanco);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.hero-content button:hover {
+  background-color: #1b5e20;
+}
+
+/* ABOUT */
+.about .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3em;
+  padding: 70px 10%;
+  background-color: var(--blanco);
+}
+
+.about img {
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  color: var(--verde-principal);
+  font-size: 1.8rem;
+  margin-bottom: 0.3em;
+}
+
+.about-text h3 {
+  font-weight: 600;
+  margin-bottom: 1em;
+  color: #666;
+}
+
+/* SERVICES */
+.services {
+  text-align: center;
+  padding: 70px 10%;
+  background-color: var(--verde-claro);
+}
+
+.services h2 {
+  color: var(--verde-principal);
+  font-size: 1.9rem;
+}
+
+.service-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2em;
+  margin-top: 3em;
+}
+
+.card {
+  background-color: var(--blanco);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  color: var(--verde-principal);
+  margin: 1em 0 0.5em;
+}
+
+.card p {
+  padding: 0 1em 1.5em;
+  font-size: 0.95rem;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+  padding: 70px 10%;
+  background-color: var(--blanco);
+}
+
+.contact p {
+  margin-bottom: 1.5em;
+}
+
+form {
+  max-width: 650px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+}
+
+.form-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+input, textarea {
+  flex: 1;
+  padding: 0.9em;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: none;
+  height: 130px;
+}
+
+button[type="submit"] {
+  background-color: var(--verde-principal);
+  border: none;
+  padding: 0.9em;
+  color: var(--blanco);
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #1b5e20;
+}
+
+/* FOOTER */
+footer {
+  background-color: var(--verde-principal);
+  color: var(--blanco);
+  text-align: center;
+  padding: 1.5em;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .navbar nav a {
+    margin: 0 0.4em;
+  }
+}
